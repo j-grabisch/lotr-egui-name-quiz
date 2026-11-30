@@ -2,7 +2,13 @@
 Speak, friend! Guess the password, “Mellon,” to enter, then take a personality quiz to find out which member of the Fellowship you are.  
 Built with Rust, eframe, and egui.
 
-# how to play
+## run the game 
+
+Install Rust, clone or download this repository, then:
+cd lotr-eqgui-name-quiz
+cargo run
+
+## how to play
 
 1. guess the password "Mellon" or "mellon"
 ![Screenshot of password guess](guess_password.png)
@@ -16,7 +22,7 @@ Built with Rust, eframe, and egui.
 4. if you succeed, you can move to the personality quiz
 ![Screenshot of success ](correctly_guessed_password.png)
 
-4. You can choose between two characters, build like quarterfinals
+4. you can choose between two characters each round which is  build like quarterfinals
 ![Screenshot of success ](personality_quiz.png)
 
 6. if you guessed pro Gandalf 3 times, you get a special round
